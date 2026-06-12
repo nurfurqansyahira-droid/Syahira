@@ -1,0 +1,6 @@
+{
+  "name": "SPM Chapter 1 Study Hub",
+  "description": "An interactive, dual-language (DLP) study guide, calculator, and practice quiz platform for SPM Form 4 Chapter 1 (Biology, Chemistry, Mathematics, and Additional Mathematics) following the KSSM syllabus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
